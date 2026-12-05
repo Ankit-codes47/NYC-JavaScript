@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stopwatch-card">
+      <header class="card-header">
+        <span class="eyebrow"
+          ><span class="status-dot"></span> PRECISION TIMER</span
+        >
+        <h1>Stopwatch</h1>
+        <p>Every second, captured.</p>
+      </header>
+      <section class="timer" aria-label="Stopwatch time" aria-live="off">
+        <div class="time-unit">
+          <h2 id="hrs">00</h2>
+          <p>HOURS</p>
+        </div>
+        <span class="separator">:</span>
+        <div class="time-unit">
+          <h2 id="mins">00</h2>
+          <p>MINUTES</p>
+        </div>
+        <span class="separator">:</span>
+        <div class="time-unit">
+          <h2 id="secs">00</h2>
+          <p>SECONDS</p>
+        </div>
+        <span class="separator milliseconds-separator">.</span>
+        <div class="time-unit milliseconds">
+          <h2 id="milisecs">00</h2>
+          <p>1/100 SEC</p>
+        </div>
+      </section>
+      <section class="controls" aria-label="Stopwatch controls">
+        <button class="button button-primary" id="startBtn" type="button">
+          <span class="play-icon" aria-hidden="true">▶</span> Start
+        </button>
+        <button class="button button-secondary" id="stopBtn" type="button">
+          <span class="pause-icon" aria-hidden="true">Ⅱ</span> Stop
+        </button>
+        <button
+          class="button button-reset"
+          id="resetBtn"
+          type="button"
+          aria-label="Reset stopwatch"
+        >
+          <span aria-hidden="true">↺</span>
+        </button>
+      </section>
+      <footer class="card-footer">
+        <span>READY WHEN YOU ARE</span><span class="footer-mark">●</span>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

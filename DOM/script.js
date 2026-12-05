@@ -128,3 +128,4 @@
 //* - Event start from top(window)
 //* - then it goes to HTML -> body -> main -> div -> button and it called capturing phase(1st execution phase)
 //* - when hit the target then go back to window it called bubbling phase.(2nd execution phase by default)
+
